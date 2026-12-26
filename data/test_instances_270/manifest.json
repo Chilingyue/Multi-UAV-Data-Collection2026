@@ -1,0 +1,4052 @@
+[
+  {
+    "id": "001",
+    "folder": "case_001_dt2_M50_N1_bs1000_1000_lambda0.0",
+    "dt": 2,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "002",
+    "folder": "case_002_dt2_M50_N1_bs1000_1000_lambda0.25",
+    "dt": 2,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "003",
+    "folder": "case_003_dt2_M50_N1_bs1000_1000_lambda0.5",
+    "dt": 2,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "004",
+    "folder": "case_004_dt2_M50_N1_bs1000_1000_lambda0.75",
+    "dt": 2,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "005",
+    "folder": "case_005_dt2_M50_N1_bs1000_1000_lambda1.0",
+    "dt": 2,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "006",
+    "folder": "case_006_dt2_M50_N1_bs2000_0_lambda0.0",
+    "dt": 2,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "007",
+    "folder": "case_007_dt2_M50_N1_bs2000_0_lambda0.25",
+    "dt": 2,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "008",
+    "folder": "case_008_dt2_M50_N1_bs2000_0_lambda0.5",
+    "dt": 2,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "009",
+    "folder": "case_009_dt2_M50_N1_bs2000_0_lambda0.75",
+    "dt": 2,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "010",
+    "folder": "case_010_dt2_M50_N1_bs2000_0_lambda1.0",
+    "dt": 2,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "011",
+    "folder": "case_011_dt2_M50_N3_bs1000_1000_lambda0.0",
+    "dt": 2,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "012",
+    "folder": "case_012_dt2_M50_N3_bs1000_1000_lambda0.25",
+    "dt": 2,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "013",
+    "folder": "case_013_dt2_M50_N3_bs1000_1000_lambda0.5",
+    "dt": 2,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "014",
+    "folder": "case_014_dt2_M50_N3_bs1000_1000_lambda0.75",
+    "dt": 2,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "015",
+    "folder": "case_015_dt2_M50_N3_bs1000_1000_lambda1.0",
+    "dt": 2,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "016",
+    "folder": "case_016_dt2_M50_N3_bs2000_0_lambda0.0",
+    "dt": 2,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "017",
+    "folder": "case_017_dt2_M50_N3_bs2000_0_lambda0.25",
+    "dt": 2,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "018",
+    "folder": "case_018_dt2_M50_N3_bs2000_0_lambda0.5",
+    "dt": 2,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "019",
+    "folder": "case_019_dt2_M50_N3_bs2000_0_lambda0.75",
+    "dt": 2,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "020",
+    "folder": "case_020_dt2_M50_N3_bs2000_0_lambda1.0",
+    "dt": 2,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "021",
+    "folder": "case_021_dt2_M50_N5_bs1000_1000_lambda0.0",
+    "dt": 2,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "022",
+    "folder": "case_022_dt2_M50_N5_bs1000_1000_lambda0.25",
+    "dt": 2,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "023",
+    "folder": "case_023_dt2_M50_N5_bs1000_1000_lambda0.5",
+    "dt": 2,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "024",
+    "folder": "case_024_dt2_M50_N5_bs1000_1000_lambda0.75",
+    "dt": 2,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "025",
+    "folder": "case_025_dt2_M50_N5_bs1000_1000_lambda1.0",
+    "dt": 2,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "026",
+    "folder": "case_026_dt2_M50_N5_bs2000_0_lambda0.0",
+    "dt": 2,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "027",
+    "folder": "case_027_dt2_M50_N5_bs2000_0_lambda0.25",
+    "dt": 2,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "028",
+    "folder": "case_028_dt2_M50_N5_bs2000_0_lambda0.5",
+    "dt": 2,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "029",
+    "folder": "case_029_dt2_M50_N5_bs2000_0_lambda0.75",
+    "dt": 2,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "030",
+    "folder": "case_030_dt2_M50_N5_bs2000_0_lambda1.0",
+    "dt": 2,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "031",
+    "folder": "case_031_dt2_M100_N1_bs1000_1000_lambda0.0",
+    "dt": 2,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "032",
+    "folder": "case_032_dt2_M100_N1_bs1000_1000_lambda0.25",
+    "dt": 2,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "033",
+    "folder": "case_033_dt2_M100_N1_bs1000_1000_lambda0.5",
+    "dt": 2,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "034",
+    "folder": "case_034_dt2_M100_N1_bs1000_1000_lambda0.75",
+    "dt": 2,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "035",
+    "folder": "case_035_dt2_M100_N1_bs1000_1000_lambda1.0",
+    "dt": 2,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "036",
+    "folder": "case_036_dt2_M100_N1_bs2000_0_lambda0.0",
+    "dt": 2,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "037",
+    "folder": "case_037_dt2_M100_N1_bs2000_0_lambda0.25",
+    "dt": 2,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "038",
+    "folder": "case_038_dt2_M100_N1_bs2000_0_lambda0.5",
+    "dt": 2,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "039",
+    "folder": "case_039_dt2_M100_N1_bs2000_0_lambda0.75",
+    "dt": 2,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "040",
+    "folder": "case_040_dt2_M100_N1_bs2000_0_lambda1.0",
+    "dt": 2,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "041",
+    "folder": "case_041_dt2_M100_N3_bs1000_1000_lambda0.0",
+    "dt": 2,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "042",
+    "folder": "case_042_dt2_M100_N3_bs1000_1000_lambda0.25",
+    "dt": 2,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "043",
+    "folder": "case_043_dt2_M100_N3_bs1000_1000_lambda0.5",
+    "dt": 2,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "044",
+    "folder": "case_044_dt2_M100_N3_bs1000_1000_lambda0.75",
+    "dt": 2,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "045",
+    "folder": "case_045_dt2_M100_N3_bs1000_1000_lambda1.0",
+    "dt": 2,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "046",
+    "folder": "case_046_dt2_M100_N3_bs2000_0_lambda0.0",
+    "dt": 2,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "047",
+    "folder": "case_047_dt2_M100_N3_bs2000_0_lambda0.25",
+    "dt": 2,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "048",
+    "folder": "case_048_dt2_M100_N3_bs2000_0_lambda0.5",
+    "dt": 2,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "049",
+    "folder": "case_049_dt2_M100_N3_bs2000_0_lambda0.75",
+    "dt": 2,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "050",
+    "folder": "case_050_dt2_M100_N3_bs2000_0_lambda1.0",
+    "dt": 2,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "051",
+    "folder": "case_051_dt2_M100_N5_bs1000_1000_lambda0.0",
+    "dt": 2,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "052",
+    "folder": "case_052_dt2_M100_N5_bs1000_1000_lambda0.25",
+    "dt": 2,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "053",
+    "folder": "case_053_dt2_M100_N5_bs1000_1000_lambda0.5",
+    "dt": 2,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "054",
+    "folder": "case_054_dt2_M100_N5_bs1000_1000_lambda0.75",
+    "dt": 2,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "055",
+    "folder": "case_055_dt2_M100_N5_bs1000_1000_lambda1.0",
+    "dt": 2,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "056",
+    "folder": "case_056_dt2_M100_N5_bs2000_0_lambda0.0",
+    "dt": 2,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "057",
+    "folder": "case_057_dt2_M100_N5_bs2000_0_lambda0.25",
+    "dt": 2,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "058",
+    "folder": "case_058_dt2_M100_N5_bs2000_0_lambda0.5",
+    "dt": 2,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "059",
+    "folder": "case_059_dt2_M100_N5_bs2000_0_lambda0.75",
+    "dt": 2,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "060",
+    "folder": "case_060_dt2_M100_N5_bs2000_0_lambda1.0",
+    "dt": 2,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "061",
+    "folder": "case_061_dt2_M150_N1_bs1000_1000_lambda0.0",
+    "dt": 2,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "062",
+    "folder": "case_062_dt2_M150_N1_bs1000_1000_lambda0.25",
+    "dt": 2,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "063",
+    "folder": "case_063_dt2_M150_N1_bs1000_1000_lambda0.5",
+    "dt": 2,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "064",
+    "folder": "case_064_dt2_M150_N1_bs1000_1000_lambda0.75",
+    "dt": 2,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "065",
+    "folder": "case_065_dt2_M150_N1_bs1000_1000_lambda1.0",
+    "dt": 2,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "066",
+    "folder": "case_066_dt2_M150_N1_bs2000_0_lambda0.0",
+    "dt": 2,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "067",
+    "folder": "case_067_dt2_M150_N1_bs2000_0_lambda0.25",
+    "dt": 2,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "068",
+    "folder": "case_068_dt2_M150_N1_bs2000_0_lambda0.5",
+    "dt": 2,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "069",
+    "folder": "case_069_dt2_M150_N1_bs2000_0_lambda0.75",
+    "dt": 2,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "070",
+    "folder": "case_070_dt2_M150_N1_bs2000_0_lambda1.0",
+    "dt": 2,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "071",
+    "folder": "case_071_dt2_M150_N3_bs1000_1000_lambda0.0",
+    "dt": 2,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "072",
+    "folder": "case_072_dt2_M150_N3_bs1000_1000_lambda0.25",
+    "dt": 2,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "073",
+    "folder": "case_073_dt2_M150_N3_bs1000_1000_lambda0.5",
+    "dt": 2,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "074",
+    "folder": "case_074_dt2_M150_N3_bs1000_1000_lambda0.75",
+    "dt": 2,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "075",
+    "folder": "case_075_dt2_M150_N3_bs1000_1000_lambda1.0",
+    "dt": 2,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "076",
+    "folder": "case_076_dt2_M150_N3_bs2000_0_lambda0.0",
+    "dt": 2,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "077",
+    "folder": "case_077_dt2_M150_N3_bs2000_0_lambda0.25",
+    "dt": 2,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "078",
+    "folder": "case_078_dt2_M150_N3_bs2000_0_lambda0.5",
+    "dt": 2,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "079",
+    "folder": "case_079_dt2_M150_N3_bs2000_0_lambda0.75",
+    "dt": 2,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "080",
+    "folder": "case_080_dt2_M150_N3_bs2000_0_lambda1.0",
+    "dt": 2,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "081",
+    "folder": "case_081_dt2_M150_N5_bs1000_1000_lambda0.0",
+    "dt": 2,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "082",
+    "folder": "case_082_dt2_M150_N5_bs1000_1000_lambda0.25",
+    "dt": 2,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "083",
+    "folder": "case_083_dt2_M150_N5_bs1000_1000_lambda0.5",
+    "dt": 2,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "084",
+    "folder": "case_084_dt2_M150_N5_bs1000_1000_lambda0.75",
+    "dt": 2,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "085",
+    "folder": "case_085_dt2_M150_N5_bs1000_1000_lambda1.0",
+    "dt": 2,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "086",
+    "folder": "case_086_dt2_M150_N5_bs2000_0_lambda0.0",
+    "dt": 2,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "087",
+    "folder": "case_087_dt2_M150_N5_bs2000_0_lambda0.25",
+    "dt": 2,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "088",
+    "folder": "case_088_dt2_M150_N5_bs2000_0_lambda0.5",
+    "dt": 2,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "089",
+    "folder": "case_089_dt2_M150_N5_bs2000_0_lambda0.75",
+    "dt": 2,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "090",
+    "folder": "case_090_dt2_M150_N5_bs2000_0_lambda1.0",
+    "dt": 2,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "091",
+    "folder": "case_091_dt4_M50_N1_bs1000_1000_lambda0.0",
+    "dt": 4,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "092",
+    "folder": "case_092_dt4_M50_N1_bs1000_1000_lambda0.25",
+    "dt": 4,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "093",
+    "folder": "case_093_dt4_M50_N1_bs1000_1000_lambda0.5",
+    "dt": 4,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "094",
+    "folder": "case_094_dt4_M50_N1_bs1000_1000_lambda0.75",
+    "dt": 4,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "095",
+    "folder": "case_095_dt4_M50_N1_bs1000_1000_lambda1.0",
+    "dt": 4,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "096",
+    "folder": "case_096_dt4_M50_N1_bs2000_0_lambda0.0",
+    "dt": 4,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "097",
+    "folder": "case_097_dt4_M50_N1_bs2000_0_lambda0.25",
+    "dt": 4,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "098",
+    "folder": "case_098_dt4_M50_N1_bs2000_0_lambda0.5",
+    "dt": 4,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "099",
+    "folder": "case_099_dt4_M50_N1_bs2000_0_lambda0.75",
+    "dt": 4,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "100",
+    "folder": "case_100_dt4_M50_N1_bs2000_0_lambda1.0",
+    "dt": 4,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "101",
+    "folder": "case_101_dt4_M50_N3_bs1000_1000_lambda0.0",
+    "dt": 4,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "102",
+    "folder": "case_102_dt4_M50_N3_bs1000_1000_lambda0.25",
+    "dt": 4,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "103",
+    "folder": "case_103_dt4_M50_N3_bs1000_1000_lambda0.5",
+    "dt": 4,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "104",
+    "folder": "case_104_dt4_M50_N3_bs1000_1000_lambda0.75",
+    "dt": 4,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "105",
+    "folder": "case_105_dt4_M50_N3_bs1000_1000_lambda1.0",
+    "dt": 4,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "106",
+    "folder": "case_106_dt4_M50_N3_bs2000_0_lambda0.0",
+    "dt": 4,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "107",
+    "folder": "case_107_dt4_M50_N3_bs2000_0_lambda0.25",
+    "dt": 4,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "108",
+    "folder": "case_108_dt4_M50_N3_bs2000_0_lambda0.5",
+    "dt": 4,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "109",
+    "folder": "case_109_dt4_M50_N3_bs2000_0_lambda0.75",
+    "dt": 4,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "110",
+    "folder": "case_110_dt4_M50_N3_bs2000_0_lambda1.0",
+    "dt": 4,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "111",
+    "folder": "case_111_dt4_M50_N5_bs1000_1000_lambda0.0",
+    "dt": 4,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "112",
+    "folder": "case_112_dt4_M50_N5_bs1000_1000_lambda0.25",
+    "dt": 4,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "113",
+    "folder": "case_113_dt4_M50_N5_bs1000_1000_lambda0.5",
+    "dt": 4,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "114",
+    "folder": "case_114_dt4_M50_N5_bs1000_1000_lambda0.75",
+    "dt": 4,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "115",
+    "folder": "case_115_dt4_M50_N5_bs1000_1000_lambda1.0",
+    "dt": 4,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "116",
+    "folder": "case_116_dt4_M50_N5_bs2000_0_lambda0.0",
+    "dt": 4,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "117",
+    "folder": "case_117_dt4_M50_N5_bs2000_0_lambda0.25",
+    "dt": 4,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "118",
+    "folder": "case_118_dt4_M50_N5_bs2000_0_lambda0.5",
+    "dt": 4,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "119",
+    "folder": "case_119_dt4_M50_N5_bs2000_0_lambda0.75",
+    "dt": 4,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "120",
+    "folder": "case_120_dt4_M50_N5_bs2000_0_lambda1.0",
+    "dt": 4,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "121",
+    "folder": "case_121_dt4_M100_N1_bs1000_1000_lambda0.0",
+    "dt": 4,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "122",
+    "folder": "case_122_dt4_M100_N1_bs1000_1000_lambda0.25",
+    "dt": 4,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "123",
+    "folder": "case_123_dt4_M100_N1_bs1000_1000_lambda0.5",
+    "dt": 4,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "124",
+    "folder": "case_124_dt4_M100_N1_bs1000_1000_lambda0.75",
+    "dt": 4,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "125",
+    "folder": "case_125_dt4_M100_N1_bs1000_1000_lambda1.0",
+    "dt": 4,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "126",
+    "folder": "case_126_dt4_M100_N1_bs2000_0_lambda0.0",
+    "dt": 4,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "127",
+    "folder": "case_127_dt4_M100_N1_bs2000_0_lambda0.25",
+    "dt": 4,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "128",
+    "folder": "case_128_dt4_M100_N1_bs2000_0_lambda0.5",
+    "dt": 4,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "129",
+    "folder": "case_129_dt4_M100_N1_bs2000_0_lambda0.75",
+    "dt": 4,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "130",
+    "folder": "case_130_dt4_M100_N1_bs2000_0_lambda1.0",
+    "dt": 4,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "131",
+    "folder": "case_131_dt4_M100_N3_bs1000_1000_lambda0.0",
+    "dt": 4,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "132",
+    "folder": "case_132_dt4_M100_N3_bs1000_1000_lambda0.25",
+    "dt": 4,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "133",
+    "folder": "case_133_dt4_M100_N3_bs1000_1000_lambda0.5",
+    "dt": 4,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "134",
+    "folder": "case_134_dt4_M100_N3_bs1000_1000_lambda0.75",
+    "dt": 4,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "135",
+    "folder": "case_135_dt4_M100_N3_bs1000_1000_lambda1.0",
+    "dt": 4,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "136",
+    "folder": "case_136_dt4_M100_N3_bs2000_0_lambda0.0",
+    "dt": 4,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "137",
+    "folder": "case_137_dt4_M100_N3_bs2000_0_lambda0.25",
+    "dt": 4,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "138",
+    "folder": "case_138_dt4_M100_N3_bs2000_0_lambda0.5",
+    "dt": 4,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "139",
+    "folder": "case_139_dt4_M100_N3_bs2000_0_lambda0.75",
+    "dt": 4,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "140",
+    "folder": "case_140_dt4_M100_N3_bs2000_0_lambda1.0",
+    "dt": 4,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "141",
+    "folder": "case_141_dt4_M100_N5_bs1000_1000_lambda0.0",
+    "dt": 4,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "142",
+    "folder": "case_142_dt4_M100_N5_bs1000_1000_lambda0.25",
+    "dt": 4,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "143",
+    "folder": "case_143_dt4_M100_N5_bs1000_1000_lambda0.5",
+    "dt": 4,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "144",
+    "folder": "case_144_dt4_M100_N5_bs1000_1000_lambda0.75",
+    "dt": 4,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "145",
+    "folder": "case_145_dt4_M100_N5_bs1000_1000_lambda1.0",
+    "dt": 4,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "146",
+    "folder": "case_146_dt4_M100_N5_bs2000_0_lambda0.0",
+    "dt": 4,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "147",
+    "folder": "case_147_dt4_M100_N5_bs2000_0_lambda0.25",
+    "dt": 4,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "148",
+    "folder": "case_148_dt4_M100_N5_bs2000_0_lambda0.5",
+    "dt": 4,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "149",
+    "folder": "case_149_dt4_M100_N5_bs2000_0_lambda0.75",
+    "dt": 4,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "150",
+    "folder": "case_150_dt4_M100_N5_bs2000_0_lambda1.0",
+    "dt": 4,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "151",
+    "folder": "case_151_dt4_M150_N1_bs1000_1000_lambda0.0",
+    "dt": 4,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "152",
+    "folder": "case_152_dt4_M150_N1_bs1000_1000_lambda0.25",
+    "dt": 4,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "153",
+    "folder": "case_153_dt4_M150_N1_bs1000_1000_lambda0.5",
+    "dt": 4,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "154",
+    "folder": "case_154_dt4_M150_N1_bs1000_1000_lambda0.75",
+    "dt": 4,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "155",
+    "folder": "case_155_dt4_M150_N1_bs1000_1000_lambda1.0",
+    "dt": 4,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "156",
+    "folder": "case_156_dt4_M150_N1_bs2000_0_lambda0.0",
+    "dt": 4,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "157",
+    "folder": "case_157_dt4_M150_N1_bs2000_0_lambda0.25",
+    "dt": 4,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "158",
+    "folder": "case_158_dt4_M150_N1_bs2000_0_lambda0.5",
+    "dt": 4,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "159",
+    "folder": "case_159_dt4_M150_N1_bs2000_0_lambda0.75",
+    "dt": 4,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "160",
+    "folder": "case_160_dt4_M150_N1_bs2000_0_lambda1.0",
+    "dt": 4,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "161",
+    "folder": "case_161_dt4_M150_N3_bs1000_1000_lambda0.0",
+    "dt": 4,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "162",
+    "folder": "case_162_dt4_M150_N3_bs1000_1000_lambda0.25",
+    "dt": 4,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "163",
+    "folder": "case_163_dt4_M150_N3_bs1000_1000_lambda0.5",
+    "dt": 4,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "164",
+    "folder": "case_164_dt4_M150_N3_bs1000_1000_lambda0.75",
+    "dt": 4,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "165",
+    "folder": "case_165_dt4_M150_N3_bs1000_1000_lambda1.0",
+    "dt": 4,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "166",
+    "folder": "case_166_dt4_M150_N3_bs2000_0_lambda0.0",
+    "dt": 4,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "167",
+    "folder": "case_167_dt4_M150_N3_bs2000_0_lambda0.25",
+    "dt": 4,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "168",
+    "folder": "case_168_dt4_M150_N3_bs2000_0_lambda0.5",
+    "dt": 4,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "169",
+    "folder": "case_169_dt4_M150_N3_bs2000_0_lambda0.75",
+    "dt": 4,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "170",
+    "folder": "case_170_dt4_M150_N3_bs2000_0_lambda1.0",
+    "dt": 4,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "171",
+    "folder": "case_171_dt4_M150_N5_bs1000_1000_lambda0.0",
+    "dt": 4,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "172",
+    "folder": "case_172_dt4_M150_N5_bs1000_1000_lambda0.25",
+    "dt": 4,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "173",
+    "folder": "case_173_dt4_M150_N5_bs1000_1000_lambda0.5",
+    "dt": 4,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "174",
+    "folder": "case_174_dt4_M150_N5_bs1000_1000_lambda0.75",
+    "dt": 4,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "175",
+    "folder": "case_175_dt4_M150_N5_bs1000_1000_lambda1.0",
+    "dt": 4,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "176",
+    "folder": "case_176_dt4_M150_N5_bs2000_0_lambda0.0",
+    "dt": 4,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "177",
+    "folder": "case_177_dt4_M150_N5_bs2000_0_lambda0.25",
+    "dt": 4,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "178",
+    "folder": "case_178_dt4_M150_N5_bs2000_0_lambda0.5",
+    "dt": 4,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "179",
+    "folder": "case_179_dt4_M150_N5_bs2000_0_lambda0.75",
+    "dt": 4,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "180",
+    "folder": "case_180_dt4_M150_N5_bs2000_0_lambda1.0",
+    "dt": 4,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "181",
+    "folder": "case_181_dt6_M50_N1_bs1000_1000_lambda0.0",
+    "dt": 6,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "182",
+    "folder": "case_182_dt6_M50_N1_bs1000_1000_lambda0.25",
+    "dt": 6,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "183",
+    "folder": "case_183_dt6_M50_N1_bs1000_1000_lambda0.5",
+    "dt": 6,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "184",
+    "folder": "case_184_dt6_M50_N1_bs1000_1000_lambda0.75",
+    "dt": 6,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "185",
+    "folder": "case_185_dt6_M50_N1_bs1000_1000_lambda1.0",
+    "dt": 6,
+    "M": 50,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "186",
+    "folder": "case_186_dt6_M50_N1_bs2000_0_lambda0.0",
+    "dt": 6,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "187",
+    "folder": "case_187_dt6_M50_N1_bs2000_0_lambda0.25",
+    "dt": 6,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "188",
+    "folder": "case_188_dt6_M50_N1_bs2000_0_lambda0.5",
+    "dt": 6,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "189",
+    "folder": "case_189_dt6_M50_N1_bs2000_0_lambda0.75",
+    "dt": 6,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "190",
+    "folder": "case_190_dt6_M50_N1_bs2000_0_lambda1.0",
+    "dt": 6,
+    "M": 50,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "191",
+    "folder": "case_191_dt6_M50_N3_bs1000_1000_lambda0.0",
+    "dt": 6,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "192",
+    "folder": "case_192_dt6_M50_N3_bs1000_1000_lambda0.25",
+    "dt": 6,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "193",
+    "folder": "case_193_dt6_M50_N3_bs1000_1000_lambda0.5",
+    "dt": 6,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "194",
+    "folder": "case_194_dt6_M50_N3_bs1000_1000_lambda0.75",
+    "dt": 6,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "195",
+    "folder": "case_195_dt6_M50_N3_bs1000_1000_lambda1.0",
+    "dt": 6,
+    "M": 50,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "196",
+    "folder": "case_196_dt6_M50_N3_bs2000_0_lambda0.0",
+    "dt": 6,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "197",
+    "folder": "case_197_dt6_M50_N3_bs2000_0_lambda0.25",
+    "dt": 6,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "198",
+    "folder": "case_198_dt6_M50_N3_bs2000_0_lambda0.5",
+    "dt": 6,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "199",
+    "folder": "case_199_dt6_M50_N3_bs2000_0_lambda0.75",
+    "dt": 6,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "200",
+    "folder": "case_200_dt6_M50_N3_bs2000_0_lambda1.0",
+    "dt": 6,
+    "M": 50,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "201",
+    "folder": "case_201_dt6_M50_N5_bs1000_1000_lambda0.0",
+    "dt": 6,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "202",
+    "folder": "case_202_dt6_M50_N5_bs1000_1000_lambda0.25",
+    "dt": 6,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "203",
+    "folder": "case_203_dt6_M50_N5_bs1000_1000_lambda0.5",
+    "dt": 6,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "204",
+    "folder": "case_204_dt6_M50_N5_bs1000_1000_lambda0.75",
+    "dt": 6,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "205",
+    "folder": "case_205_dt6_M50_N5_bs1000_1000_lambda1.0",
+    "dt": 6,
+    "M": 50,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "206",
+    "folder": "case_206_dt6_M50_N5_bs2000_0_lambda0.0",
+    "dt": 6,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "207",
+    "folder": "case_207_dt6_M50_N5_bs2000_0_lambda0.25",
+    "dt": 6,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "208",
+    "folder": "case_208_dt6_M50_N5_bs2000_0_lambda0.5",
+    "dt": 6,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "209",
+    "folder": "case_209_dt6_M50_N5_bs2000_0_lambda0.75",
+    "dt": 6,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "210",
+    "folder": "case_210_dt6_M50_N5_bs2000_0_lambda1.0",
+    "dt": 6,
+    "M": 50,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "211",
+    "folder": "case_211_dt6_M100_N1_bs1000_1000_lambda0.0",
+    "dt": 6,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "212",
+    "folder": "case_212_dt6_M100_N1_bs1000_1000_lambda0.25",
+    "dt": 6,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "213",
+    "folder": "case_213_dt6_M100_N1_bs1000_1000_lambda0.5",
+    "dt": 6,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "214",
+    "folder": "case_214_dt6_M100_N1_bs1000_1000_lambda0.75",
+    "dt": 6,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "215",
+    "folder": "case_215_dt6_M100_N1_bs1000_1000_lambda1.0",
+    "dt": 6,
+    "M": 100,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "216",
+    "folder": "case_216_dt6_M100_N1_bs2000_0_lambda0.0",
+    "dt": 6,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "217",
+    "folder": "case_217_dt6_M100_N1_bs2000_0_lambda0.25",
+    "dt": 6,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "218",
+    "folder": "case_218_dt6_M100_N1_bs2000_0_lambda0.5",
+    "dt": 6,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "219",
+    "folder": "case_219_dt6_M100_N1_bs2000_0_lambda0.75",
+    "dt": 6,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "220",
+    "folder": "case_220_dt6_M100_N1_bs2000_0_lambda1.0",
+    "dt": 6,
+    "M": 100,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "221",
+    "folder": "case_221_dt6_M100_N3_bs1000_1000_lambda0.0",
+    "dt": 6,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "222",
+    "folder": "case_222_dt6_M100_N3_bs1000_1000_lambda0.25",
+    "dt": 6,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "223",
+    "folder": "case_223_dt6_M100_N3_bs1000_1000_lambda0.5",
+    "dt": 6,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "224",
+    "folder": "case_224_dt6_M100_N3_bs1000_1000_lambda0.75",
+    "dt": 6,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "225",
+    "folder": "case_225_dt6_M100_N3_bs1000_1000_lambda1.0",
+    "dt": 6,
+    "M": 100,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "226",
+    "folder": "case_226_dt6_M100_N3_bs2000_0_lambda0.0",
+    "dt": 6,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "227",
+    "folder": "case_227_dt6_M100_N3_bs2000_0_lambda0.25",
+    "dt": 6,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "228",
+    "folder": "case_228_dt6_M100_N3_bs2000_0_lambda0.5",
+    "dt": 6,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "229",
+    "folder": "case_229_dt6_M100_N3_bs2000_0_lambda0.75",
+    "dt": 6,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "230",
+    "folder": "case_230_dt6_M100_N3_bs2000_0_lambda1.0",
+    "dt": 6,
+    "M": 100,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "231",
+    "folder": "case_231_dt6_M100_N5_bs1000_1000_lambda0.0",
+    "dt": 6,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "232",
+    "folder": "case_232_dt6_M100_N5_bs1000_1000_lambda0.25",
+    "dt": 6,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "233",
+    "folder": "case_233_dt6_M100_N5_bs1000_1000_lambda0.5",
+    "dt": 6,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "234",
+    "folder": "case_234_dt6_M100_N5_bs1000_1000_lambda0.75",
+    "dt": 6,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "235",
+    "folder": "case_235_dt6_M100_N5_bs1000_1000_lambda1.0",
+    "dt": 6,
+    "M": 100,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "236",
+    "folder": "case_236_dt6_M100_N5_bs2000_0_lambda0.0",
+    "dt": 6,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "237",
+    "folder": "case_237_dt6_M100_N5_bs2000_0_lambda0.25",
+    "dt": 6,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "238",
+    "folder": "case_238_dt6_M100_N5_bs2000_0_lambda0.5",
+    "dt": 6,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "239",
+    "folder": "case_239_dt6_M100_N5_bs2000_0_lambda0.75",
+    "dt": 6,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "240",
+    "folder": "case_240_dt6_M100_N5_bs2000_0_lambda1.0",
+    "dt": 6,
+    "M": 100,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "241",
+    "folder": "case_241_dt6_M150_N1_bs1000_1000_lambda0.0",
+    "dt": 6,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "242",
+    "folder": "case_242_dt6_M150_N1_bs1000_1000_lambda0.25",
+    "dt": 6,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "243",
+    "folder": "case_243_dt6_M150_N1_bs1000_1000_lambda0.5",
+    "dt": 6,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "244",
+    "folder": "case_244_dt6_M150_N1_bs1000_1000_lambda0.75",
+    "dt": 6,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "245",
+    "folder": "case_245_dt6_M150_N1_bs1000_1000_lambda1.0",
+    "dt": 6,
+    "M": 150,
+    "N": 1,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "246",
+    "folder": "case_246_dt6_M150_N1_bs2000_0_lambda0.0",
+    "dt": 6,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "247",
+    "folder": "case_247_dt6_M150_N1_bs2000_0_lambda0.25",
+    "dt": 6,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "248",
+    "folder": "case_248_dt6_M150_N1_bs2000_0_lambda0.5",
+    "dt": 6,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "249",
+    "folder": "case_249_dt6_M150_N1_bs2000_0_lambda0.75",
+    "dt": 6,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "250",
+    "folder": "case_250_dt6_M150_N1_bs2000_0_lambda1.0",
+    "dt": 6,
+    "M": 150,
+    "N": 1,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "251",
+    "folder": "case_251_dt6_M150_N3_bs1000_1000_lambda0.0",
+    "dt": 6,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "252",
+    "folder": "case_252_dt6_M150_N3_bs1000_1000_lambda0.25",
+    "dt": 6,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "253",
+    "folder": "case_253_dt6_M150_N3_bs1000_1000_lambda0.5",
+    "dt": 6,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "254",
+    "folder": "case_254_dt6_M150_N3_bs1000_1000_lambda0.75",
+    "dt": 6,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "255",
+    "folder": "case_255_dt6_M150_N3_bs1000_1000_lambda1.0",
+    "dt": 6,
+    "M": 150,
+    "N": 3,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "256",
+    "folder": "case_256_dt6_M150_N3_bs2000_0_lambda0.0",
+    "dt": 6,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "257",
+    "folder": "case_257_dt6_M150_N3_bs2000_0_lambda0.25",
+    "dt": 6,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "258",
+    "folder": "case_258_dt6_M150_N3_bs2000_0_lambda0.5",
+    "dt": 6,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "259",
+    "folder": "case_259_dt6_M150_N3_bs2000_0_lambda0.75",
+    "dt": 6,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "260",
+    "folder": "case_260_dt6_M150_N3_bs2000_0_lambda1.0",
+    "dt": 6,
+    "M": 150,
+    "N": 3,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "261",
+    "folder": "case_261_dt6_M150_N5_bs1000_1000_lambda0.0",
+    "dt": 6,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "262",
+    "folder": "case_262_dt6_M150_N5_bs1000_1000_lambda0.25",
+    "dt": 6,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "263",
+    "folder": "case_263_dt6_M150_N5_bs1000_1000_lambda0.5",
+    "dt": 6,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "264",
+    "folder": "case_264_dt6_M150_N5_bs1000_1000_lambda0.75",
+    "dt": 6,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "265",
+    "folder": "case_265_dt6_M150_N5_bs1000_1000_lambda1.0",
+    "dt": 6,
+    "M": 150,
+    "N": 5,
+    "bs": "1000_1000",
+    "site": "center",
+    "bs_position": [
+      1000,
+      1000,
+      0
+    ],
+    "lambda_weight": 1.0
+  },
+  {
+    "id": "266",
+    "folder": "case_266_dt6_M150_N5_bs2000_0_lambda0.0",
+    "dt": 6,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.0
+  },
+  {
+    "id": "267",
+    "folder": "case_267_dt6_M150_N5_bs2000_0_lambda0.25",
+    "dt": 6,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.25
+  },
+  {
+    "id": "268",
+    "folder": "case_268_dt6_M150_N5_bs2000_0_lambda0.5",
+    "dt": 6,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.5
+  },
+  {
+    "id": "269",
+    "folder": "case_269_dt6_M150_N5_bs2000_0_lambda0.75",
+    "dt": 6,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 0.75
+  },
+  {
+    "id": "270",
+    "folder": "case_270_dt6_M150_N5_bs2000_0_lambda1.0",
+    "dt": 6,
+    "M": 150,
+    "N": 5,
+    "bs": "2000_0",
+    "site": "edge",
+    "bs_position": [
+      2000,
+      0,
+      0
+    ],
+    "lambda_weight": 1.0
+  }
+]
