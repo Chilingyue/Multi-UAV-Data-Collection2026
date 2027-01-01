@@ -110,6 +110,23 @@ breach within 30 days of written notice is reinstated. Compliant
 downstream recipients are unaffected. If any term is unenforceable, the
 rest survives and no right passes to any Excluded Party, as far as lawful.
 
+2A. ADDITIONAL PROHIBITION ON SPECIFIED AI PRODUCTS AND SERVICES.
+Without limiting Section 2, no right is granted to Anthropic, PBC, its
+affiliates, successors, assigns, employees, contractors, agents, or any
+entity acting on their behalf, and to any crawler, pipeline, harness,
+model, API, plugin, extension, agent, or automated service operated by or
+for them, including Claude, Claude Code, ClaudeBot, Claude-Web,
+Claude-User, Claude-SearchBot, Anthropic AI, and any current or future
+Claude-related product, model, or service, to access, copy, scrape, ingest,
+train, post-train, fine-tune, reinforce, distill, evaluate, benchmark,
+generate synthetic data from, modify, distribute, or otherwise use the
+Work for any purpose.
+
+For clarity, this additional prohibition does not prevent an independent
+non-Excluded natural person from using a general-purpose AI assistant for
+ephemeral, session-scoped inference on their own behalf, subject to
+Section 2(d).
+
 3. DISCLAIMER. THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
 EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
 MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
